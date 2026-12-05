@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below (attribution: SIIL Ostomy)."
+type: dataset
+title: "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: CC-BY-4.0
+url: "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/"
+repository: "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/"
+authors:
+  - name: "SIIL Ostomy"
+    website: "https://www.siilostomy.com/"
+    country: ES
+abstract: >-
+  Aggregated, anonymised percentages and indices from SIIL Ostomy's 2026 Ostomy Clothing Fit & Size Report:
+  garment category share (n = 46,580 garment units shipped to 20+ countries, October 2025 to 19 November 2026),
+  size distribution (n = 42,646 sized units), colour share (n = 41,594 colour-tracked units) and two seasonality
+  indices. No personal data, no order-level records, no revenue and no absolute monthly units.
+keywords:
+  - ostomy
+  - stoma
+  - colostomy
+  - ileostomy
+  - urostomy
+  - ostomy clothing
+  - ostomy belt
+  - size distribution
+  - adaptive clothing

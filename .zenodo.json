@@ -1,0 +1,18 @@
+{
+  "upload_type": "dataset",
+  "title": "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026",
+  "version": "1.0.0",
+  "publication_date": "2026-12-05",
+  "creators": [
+    {"name": "SIIL Ostomy", "affiliation": "SIIL Ostomy"}
+  ],
+  "description": "<p>SIIL Ostomy's 2026 Fit &amp; Size dataset: aggregated, anonymised percentages and indices from the 2026 Ostomy Clothing Fit &amp; Size Report by SIIL Ostomy. Garment category share (n = 46,580 garment units shipped to 20+ countries, October 2025 to 19 November 2026), size distribution XS to 3XL (n = 42,646 sized units), colour share (n = 41,594 colour-tracked units) and two seasonality indices (January 2026 = 1.0).</p><p>No personal data, no order-level records, no revenue and no absolute monthly units. Every value is already published in the report: https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["ostomy", "stoma", "colostomy", "ileostomy", "urostomy", "ostomy clothing", "ostomy belt", "size distribution", "adaptive clothing", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/", "relation": "isIdenticalTo", "resource_type": "dataset"},
+    {"identifier": "https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/", "relation": "isSupplementTo", "resource_type": "publication-report"}
+  ],
+  "language": "eng"
+}

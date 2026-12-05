@@ -1,0 +1,282 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "siil-ostomy-garment-fit-size-2026",
+  "id": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
+  "title": "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026",
+  "description": "Aggregated, anonymised percentages and indices from SIIL Ostomy's 2026 Ostomy Clothing Fit & Size Report: garment category share (n = 46,580 garment units), size distribution (n = 42,646 sized units), colour share (n = 41,594 colour-tracked units) and two seasonality indices. Zero personal data, no order-level records, no revenue and no absolute monthly units.",
+  "version": "1.0.0",
+  "created": "2026-12-05",
+  "homepage": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
+  "keywords": [
+    "ostomy",
+    "stoma",
+    "colostomy",
+    "ileostomy",
+    "urostomy",
+    "ostomy clothing",
+    "ostomy belt",
+    "size distribution",
+    "adaptive clothing",
+    "open data"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "SIIL Ostomy",
+      "roles": [
+        "creator",
+        "publisher"
+      ],
+      "path": "https://www.siilostomy.com/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (en)",
+      "path": "https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (en-gb)",
+      "path": "https://www.siilostomy.com/en-gb/stoma-clothing-fit-size-report-2026/"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (es)",
+      "path": "https://www.siilostomy.com/estudio-ropa-ostomia-tallas-uso-diario-2026/"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (de)",
+      "path": "https://www.siilostomy.com/de/stoma-kleidung-passform-groessen-report-2026/"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (fr)",
+      "path": "https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/"
+    }
+  ],
+  "temporal": {
+    "start": "2025-10-01",
+    "end": "2026-11-19"
+  },
+  "resources": [
+    {
+      "name": "color-share-2026",
+      "path": "data/color_share_2026.csv",
+      "title": "Colour share of colour-tracked ostomy garments, 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 336,
+      "hash": "sha256:070dd9558226443acbbb306504dc8a725f975f4ecafd6bf71c8d855a84a0f88e",
+      "schema": {
+        "fields": [
+          {
+            "name": "color",
+            "type": "string",
+            "description": "Colour family (machine key)"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Human-readable label (English)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of the base n, in percent (1 decimal)"
+          },
+          {
+            "name": "n_units_base",
+            "type": "integer",
+            "description": "Number of anonymised garment units the percentages are computed on"
+          },
+          {
+            "name": "period_start",
+            "type": "date",
+            "description": "Start of the observation window"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "End of the observation window"
+          }
+        ]
+      }
+    },
+    {
+      "name": "garment-category-share-2026",
+      "path": "data/garment_category_share_2026.csv",
+      "title": "Share of ostomy garment demand by category, 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 516,
+      "hash": "sha256:8f2177099f9feeb9df315d048a83cc460fa63246a5b8841dfdc6ebb61a3ef81f",
+      "schema": {
+        "fields": [
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Garment family (machine key)"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Human-readable label (English)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of the base n, in percent (1 decimal)"
+          },
+          {
+            "name": "n_units_base",
+            "type": "integer",
+            "description": "Number of anonymised garment units the percentages are computed on"
+          },
+          {
+            "name": "period_start",
+            "type": "date",
+            "description": "Start of the observation window"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "End of the observation window"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seasonality-index-2026",
+      "path": "data/seasonality_index_2026.csv",
+      "title": "Seasonality indices published in the report (January 2026 = 1.0)",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 401,
+      "hash": "sha256:ef48ddce1555a339d49b2118c3801844f3fbe7d134bdd73cdc3e84138af16020",
+      "schema": {
+        "fields": [
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Garment family the index refers to"
+          },
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Calendar month (YYYY-MM)"
+          },
+          {
+            "name": "index_vs_january",
+            "type": "number",
+            "description": "Monthly volume index, January 2026 = 1.0"
+          },
+          {
+            "name": "published_as",
+            "type": "string",
+            "description": "How the figure is worded in the public report"
+          },
+          {
+            "name": "n_units_base",
+            "type": "integer",
+            "description": "Number of anonymised garment units the percentages are computed on"
+          }
+        ]
+      }
+    },
+    {
+      "name": "size-distribution-2026",
+      "path": "data/size_distribution_2026.csv",
+      "title": "Size distribution of sized ostomy garments, 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 340,
+      "hash": "sha256:e6ef10939abc55f0ce0d58ef7900cfe941a35b6a9da96131625ffe046f30538c",
+      "schema": {
+        "fields": [
+          {
+            "name": "size",
+            "type": "string",
+            "description": "Garment size label"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Human-readable label (English)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of the base n, in percent (1 decimal)"
+          },
+          {
+            "name": "n_units_base",
+            "type": "integer",
+            "description": "Number of anonymised garment units the percentages are computed on"
+          },
+          {
+            "name": "period_start",
+            "type": "date",
+            "description": "Start of the observation window"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "End of the observation window"
+          }
+        ]
+      }
+    },
+    {
+      "name": "size-groups-2026",
+      "path": "data/size_groups_2026.csv",
+      "title": "Size groups, 2026",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 207,
+      "hash": "sha256:7b871b374b1cbd599a319365ad2c2d39772c942552d58e665b67f1ef7fcc425b",
+      "schema": {
+        "fields": [
+          {
+            "name": "size_group",
+            "type": "string",
+            "description": "Size group"
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Human-readable label (English)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of the base n, in percent (1 decimal)"
+          },
+          {
+            "name": "n_units_base",
+            "type": "integer",
+            "description": "Number of anonymised garment units the percentages are computed on"
+          },
+          {
+            "name": "period_start",
+            "type": "date",
+            "description": "Start of the observation window"
+          },
+          {
+            "name": "period_end",
+            "type": "date",
+            "description": "End of the observation window"
+          }
+        ]
+      }
+    }
+  ]
+}
