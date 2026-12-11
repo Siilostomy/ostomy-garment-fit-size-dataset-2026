@@ -28,7 +28,7 @@ configs:
 
 # SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026
 
-**Version 1.0.0 · Published 2026-12-05 · Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Author and publisher: SIIL Ostomy**
+**Version 1.1.0 · Updated 2026-12-11 (first published 2026-12-05) · Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Author and publisher: SIIL Ostomy**
 
 SIIL Ostomy's 2026 Fit & Size dataset summarises **46,580 anonymised ostomy garment units** shipped to **20+ countries**
 (October 2025 – 19 November 2026; 99.9 % in calendar year 2026). It is the open-data companion of the
@@ -56,7 +56,7 @@ ileostomy or urostomy. Every value is an aggregated percentage or index that is 
 | `data/color_share_2026.csv` | Share by colour family | 41,594 colour-tracked units |
 | `data/seasonality_index_2026.csv` | Monthly index (January 2026 = 1.0) for swimwear and high-waisted underwear, only the months published in the report | 46,580 garment units |
 | `datapackage.json` | [Frictionless Data Package](https://datapackage.org/) descriptor with schema, bytes and sha256 of every CSV | — |
-| `CITATION.cff`, `.zenodo.json` | Citation metadata | — |
+| `CITATION.cff`, `.zenodo.json` | Citation and Zenodo archival metadata | — |
 
 All CSVs are UTF-8, comma-separated, LF line endings, one header row, decimal point `.`.
 Download base URL: `https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/`.
@@ -77,17 +77,45 @@ Download base URL: `https://www.siilostomy.com/datasets/ostomy-garment-fit-size-
 - It does not describe the whole ostomy population: it describes the garments chosen by SIIL Ostomy buyers.
 - It contains no prices, revenue or volumes.
 
+## Companion 2026 Reports (20 Languages)
+
+| Language | Locale | Report URL |
+|---|---|---|
+| English (US / Global) | `en` | [https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/](https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/) |
+| English (UK) | `en-gb` | [https://www.siilostomy.com/en-gb/stoma-clothing-fit-size-report-2026/](https://www.siilostomy.com/en-gb/stoma-clothing-fit-size-report-2026/) |
+| Español | `es` | [https://www.siilostomy.com/estudio-ropa-ostomia-tallas-uso-diario-2026/](https://www.siilostomy.com/estudio-ropa-ostomia-tallas-uso-diario-2026/) |
+| Français | `fr` | [https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/](https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/) |
+| Deutsch | `de` | [https://www.siilostomy.com/de/stoma-kleidung-passform-groessen-report-2026/](https://www.siilostomy.com/de/stoma-kleidung-passform-groessen-report-2026/) |
+| Italiano | `it` | [https://siilostomy.org/it/blogs/blog-stomia/rapporto-abbigliamento-stomia-taglie-2026](https://siilostomy.org/it/blogs/blog-stomia/rapporto-abbigliamento-stomia-taglie-2026) |
+| Polski | `pl` | [https://siilostomy.org/pl/blogs/blog-stomijny/raport-odziez-stomijna-rozmiary-2026](https://siilostomy.org/pl/blogs/blog-stomijny/raport-odziez-stomijna-rozmiary-2026) |
+| Čeština | `cs` | [https://siilostomy.org/cs/blogs/stomicky-blog/zprava-stomicke-obleceni-velikosti-2026](https://siilostomy.org/cs/blogs/stomicky-blog/zprava-stomicke-obleceni-velikosti-2026) |
+| Slovenčina | `sk` | [https://siilostomy.org/sk/blogs/stomia-blog/sprava-stomicke-oblecenie-velkosti-2026](https://siilostomy.org/sk/blogs/stomia-blog/sprava-stomicke-oblecenie-velkosti-2026) |
+| Svenska | `sv` | [https://siilostomy.org/sv/blogs/stomi-blogg-1/stomiklader-storlekar-och-vardag-rapport-2026](https://siilostomy.org/sv/blogs/stomi-blogg-1/stomiklader-storlekar-och-vardag-rapport-2026) |
+| Norsk (Bokmål) | `nb` | [https://siilostomy.org/nb/blogs/stomi-blogg/stomiklaer-passform-storrelser-rapport-2026](https://siilostomy.org/nb/blogs/stomi-blogg/stomiklaer-passform-storrelser-rapport-2026) |
+| Dansk | `da` | [https://siilostomy.org/da/blogs/stomi-blog/stomitoj-pasform-storrelser-rapport-2026](https://siilostomy.org/da/blogs/stomi-blog/stomitoj-pasform-storrelser-rapport-2026) |
+| Suomi | `fi` | [https://siilostomy.org/fi/blogs/avanneblogi/avannevaatteet-koot-ja-kaytto-raportti-2026](https://siilostomy.org/fi/blogs/avanneblogi/avannevaatteet-koot-ja-kaytto-raportti-2026) |
+| Nederlands | `nl` | [https://siilostomy.org/nl/blogs/stoma-blog/stoma-kleding-maten-en-gebruik-rapport-2026](https://siilostomy.org/nl/blogs/stoma-blog/stoma-kleding-maten-en-gebruik-rapport-2026) |
+| Ελληνικά | `el` | [https://siilostomy.org/el/blogs/blog-stomias/ekthesi-rouxa-stomias-megethi-2026](https://siilostomy.org/el/blogs/blog-stomias/ekthesi-rouxa-stomias-megethi-2026) |
+| Magyar | `hu` | [https://siilostomy.org/hu/blogs/sztoma-blog/sztoma-ruhazat-meretek-jelentes-2026](https://siilostomy.org/hu/blogs/sztoma-blog/sztoma-ruhazat-meretek-jelentes-2026) |
+| Română | `ro` | [https://siilostomy.org/ro/blogs/blog-stomie/raport-imbracaminte-stoma-marimi-2026](https://siilostomy.org/ro/blogs/blog-stomie/raport-imbracaminte-stoma-marimi-2026) |
+| Português | `pt` | [https://siilostomy.org/pt/blogs/blog-estomia-pt/relatorio-roupa-ostomia-tamanhos-2026](https://siilostomy.org/pt/blogs/blog-estomia-pt/relatorio-roupa-ostomia-tamanhos-2026) |
+| Hrvatski | `hr` | [https://siilostomy.org/hr/blogs/stomia-blog/izvjesce-odjeca-za-stomu-velicine-2026](https://siilostomy.org/hr/blogs/stomia-blog/izvjesce-odjeca-za-stomu-velicine-2026) |
+| 日本語 | `ja` | [https://siilostomy.org/ja/blogs/sutoma-blog/sutoma-irui-saizu-deta-repoto-2026](https://siilostomy.org/ja/blogs/sutoma-blog/sutoma-irui-saizu-deta-repoto-2026) |
+
+## Machine-Readable Discovery & MCP Endpoints
+
+- **Open Dataset landing page:** https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/
+- **Wikidata entity:** https://www.wikidata.org/wiki/Q141493753
+- **LLMs guides:** https://www.siilostomy.com/llms.txt · https://siilostomy.org/llms.txt
+- **Structured AI catalog feeds (20 markets, 4,989 rows):** https://www.siilostomy.com/feeds/ai/
+- **Public read-only MCP endpoints:** `https://mcp.siilostomy.com/mcp` (`com.siilostomy/store`) · `https://mcp.siilostomy.com/content-mcp/mcp` (`com.siilostomy/guides`)
+
 ## How to cite
 
-> SIIL Ostomy (2026). *SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026* (Version 1.0.0) [Data set].
+> SIIL Ostomy (2026). *SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026* (Version 1.1.0) [Data set].
 > https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/
 
-Facts may be quoted with the attribution "SIIL Ostomy". The human-readable report is available in five languages:
-[English](https://www.siilostomy.com/en/ostomy-clothing-fit-size-report-2026/) ·
-[English (UK)](https://www.siilostomy.com/en-gb/stoma-clothing-fit-size-report-2026/) ·
-[Español](https://www.siilostomy.com/estudio-ropa-ostomia-tallas-uso-diario-2026/) ·
-[Deutsch](https://www.siilostomy.com/de/stoma-kleidung-passform-groessen-report-2026/) ·
-[Français](https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/).
+Facts may be quoted with the attribution "SIIL Ostomy".
 
 ## Licence
 
@@ -96,4 +124,5 @@ including commercial use, provided you give appropriate credit to **SIIL Ostomy*
 
 ## Changelog
 
+- **1.1.0 (2026-12-11)** — Added Zenodo archival metadata, all 20 localized companion 2026 Report URLs, and public machine-readable discovery / MCP endpoints. Underlying CSV values unchanged.
 - **1.0.0 (2026-12-05)** — First public release.
