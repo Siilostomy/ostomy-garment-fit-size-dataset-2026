@@ -3,6 +3,7 @@ message: "If you use this dataset, please cite it as below (attribution: SIIL Os
 type: dataset
 title: "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026"
 version: "1.1.0"
+doi: "10.5281/zenodo.25082153"
 date-released: "2026-12-11"
 license: CC-BY-4.0
 url: "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/"
