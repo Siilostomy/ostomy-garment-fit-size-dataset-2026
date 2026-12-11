@@ -4,7 +4,7 @@
   "id": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
   "title": "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026",
   "description": "Aggregated, anonymised percentages and indices from SIIL Ostomy's 2026 Ostomy Clothing Fit & Size Report: garment category share (n = 46,580 garment units), size distribution (n = 42,646 sized units), colour share (n = 41,594 colour-tracked units) and two seasonality indices. Zero personal data, no order-level records, no revenue and no absolute monthly units.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "created": "2026-12-05",
   "homepage": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
   "keywords": [
@@ -50,12 +50,80 @@
       "path": "https://www.siilostomy.com/estudio-ropa-ostomia-tallas-uso-diario-2026/"
     },
     {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (fr)",
+      "path": "https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/"
+    },
+    {
       "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (de)",
       "path": "https://www.siilostomy.com/de/stoma-kleidung-passform-groessen-report-2026/"
     },
     {
-      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (fr)",
-      "path": "https://www.siilostomy.com/fr/rapport-vetements-stomie-tailles-quotidien-2026/"
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (it)",
+      "path": "https://siilostomy.org/it/blogs/blog-stomia/rapporto-abbigliamento-stomia-taglie-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (pl)",
+      "path": "https://siilostomy.org/pl/blogs/blog-stomijny/raport-odziez-stomijna-rozmiary-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (cs)",
+      "path": "https://siilostomy.org/cs/blogs/stomicky-blog/zprava-stomicke-obleceni-velikosti-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (sk)",
+      "path": "https://siilostomy.org/sk/blogs/stomia-blog/sprava-stomicke-oblecenie-velkosti-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (sv)",
+      "path": "https://siilostomy.org/sv/blogs/stomi-blogg-1/stomiklader-storlekar-och-vardag-rapport-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (nb)",
+      "path": "https://siilostomy.org/nb/blogs/stomi-blogg/stomiklaer-passform-storrelser-rapport-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (da)",
+      "path": "https://siilostomy.org/da/blogs/stomi-blog/stomitoj-pasform-storrelser-rapport-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (fi)",
+      "path": "https://siilostomy.org/fi/blogs/avanneblogi/avannevaatteet-koot-ja-kaytto-raportti-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (nl)",
+      "path": "https://siilostomy.org/nl/blogs/stoma-blog/stoma-kleding-maten-en-gebruik-rapport-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (el)",
+      "path": "https://siilostomy.org/el/blogs/blog-stomias/ekthesi-rouxa-stomias-megethi-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (hu)",
+      "path": "https://siilostomy.org/hu/blogs/sztoma-blog/sztoma-ruhazat-meretek-jelentes-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (ro)",
+      "path": "https://siilostomy.org/ro/blogs/blog-stomie/raport-imbracaminte-stoma-marimi-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (pt)",
+      "path": "https://siilostomy.org/pt/blogs/blog-estomia-pt/relatorio-roupa-ostomia-tamanhos-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (hr)",
+      "path": "https://siilostomy.org/hr/blogs/stomia-blog/izvjesce-odjeca-za-stomu-velicine-2026"
+    },
+    {
+      "title": "SIIL Ostomy 2026 Ostomy Clothing Fit & Size Report (ja)",
+      "path": "https://siilostomy.org/ja/blogs/sutoma-blog/sutoma-irui-saizu-deta-repoto-2026"
+    },
+    {
+      "title": "Zenodo permanent archive (DOI 10.5281/zenodo.25082153)",
+      "path": "https://doi.org/10.5281/zenodo.25082153"
+    },
+    {
+      "title": "GitHub repository (Siilostomy/ostomy-garment-fit-size-dataset-2026)",
+      "path": "https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026"
     }
   ],
   "temporal": {
@@ -278,5 +346,6 @@
         ]
       }
     }
-  ]
+  ],
+  "doi": "10.5281/zenodo.25082153"
 }
