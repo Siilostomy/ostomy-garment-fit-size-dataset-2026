@@ -28,6 +28,8 @@ configs:
 
 # SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25082153.svg)](https://doi.org/10.5281/zenodo.25082153)
+
 **Version 1.1.0 · Updated 2026-12-11 (first published 2026-12-05) · Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Author and publisher: SIIL Ostomy**
 
 SIIL Ostomy's 2026 Fit & Size dataset summarises **46,580 anonymised ostomy garment units** shipped to **20+ countries**
@@ -105,6 +107,7 @@ Download base URL: `https://www.siilostomy.com/datasets/ostomy-garment-fit-size-
 ## Machine-Readable Discovery & MCP Endpoints
 
 - **Open Dataset landing page:** https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/
+- **Zenodo permanent record (DOI):** https://doi.org/10.5281/zenodo.25082153 (all-versions concept DOI: https://doi.org/10.5281/zenodo.25082152)
 - **Wikidata entity:** https://www.wikidata.org/wiki/Q141493753
 - **LLMs guides:** https://www.siilostomy.com/llms.txt · https://siilostomy.org/llms.txt
 - **Structured AI catalog feeds (20 markets, 4,989 rows):** https://www.siilostomy.com/feeds/ai/
@@ -113,7 +116,7 @@ Download base URL: `https://www.siilostomy.com/datasets/ostomy-garment-fit-size-
 ## How to cite
 
 > SIIL Ostomy (2026). *SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026* (Version 1.1.0) [Data set].
-> https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/
+> Zenodo. https://doi.org/10.5281/zenodo.25082153 · https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/
 
 Facts may be quoted with the attribution "SIIL Ostomy".
 
