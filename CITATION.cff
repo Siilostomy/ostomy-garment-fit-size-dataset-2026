@@ -4,6 +4,22 @@ type: dataset
 title: "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026"
 version: "1.1.0"
 doi: "10.5281/zenodo.25082153"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25082153"
+    description: "Zenodo archival release v1.1.0"
+  - type: doi
+    value: "10.5281/zenodo.25082152"
+    description: "Zenodo concept DOI (all versions)"
+  - type: doi
+    value: "10.6084/m9.figshare.35335981.v1"
+    description: "Figshare 20-language companion archive"
+  - type: url
+    value: "https://openalex.org/W7250403014"
+    description: "OpenAlex indexed record (Zenodo)"
+  - type: url
+    value: "https://openalex.org/W7252389438"
+    description: "OpenAlex indexed record (Figshare)"
 date-released: "2026-12-11"
 license: CC-BY-4.0
 url: "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/"
@@ -26,5 +42,7 @@ keywords:
   - urostomy
   - ostomy clothing
   - ostomy belt
+  - ostomy bag covers
   - size distribution
   - adaptive clothing
+  - open data
