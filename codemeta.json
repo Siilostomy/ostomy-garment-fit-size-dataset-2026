@@ -1,0 +1,50 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "Dataset",
+  "name": "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026",
+  "description": "Aggregated, anonymised demand, sizing (XS-3XL), colour and seasonality dataset covering 46,580 ostomy garment units shipped across 20+ countries (Oct 2025 - Nov 2026). Published under CC BY 4.0.",
+  "version": "1.1.0",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-19",
+  "license": "https://spdx.org/licenses/CC-BY-4.0",
+  "identifier": "https://doi.org/10.5281/zenodo.25082153",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25082153",
+    "https://doi.org/10.5281/zenodo.25082152",
+    "https://doi.org/10.6084/m9.figshare.35335981.v1",
+    "https://openalex.org/W7250403014",
+    "https://openalex.org/W7252389438",
+    "https://www.wikidata.org/wiki/Q141493753"
+  ],
+  "url": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
+  "codeRepository": "https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "SIIL Ostomy",
+      "url": "https://www.siilostomy.com/",
+      "sameAs": "https://www.wikidata.org/wiki/Q141493753"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "SIIL Ostomy",
+    "url": "https://www.siilostomy.com/"
+  },
+  "keywords": [
+    "ostomy",
+    "stoma",
+    "colostomy",
+    "ileostomy",
+    "urostomy",
+    "ostomy belt",
+    "ostomy bag covers",
+    "ostomy underwear",
+    "adaptive clothing",
+    "size distribution",
+    "open data",
+    "mcp"
+  ],
+  "isAccessibleForFree": true,
+  "inLanguage": "en"
+}
