@@ -1,0 +1,593 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "recordSet": "cr:recordSet",
+    "sc": "https://schema.org/",
+    "source": "cr:source"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "siil-ostomy-garment-fit-size-2026",
+  "alternateName": "SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026",
+  "description": "Aggregated, anonymised percentages and indices from SIIL Ostomy's 2026 Ostomy Clothing Fit & Size Report: garment category share (n = 46,580 garment units), size distribution XS-3XL (n = 42,646), colour share (n = 41,594) and monthly seasonality indices. CC BY 4.0, zero PII.",
+  "version": "1.1.0",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-19",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
+  "citeAs": "SIIL Ostomy (2026). SIIL Ostomy — Ostomy Garment Fit & Size Open Dataset 2026 (Version 1.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25082153 (Figshare companion: https://doi.org/10.6084/m9.figshare.35335981.v1)",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25082153",
+    "https://doi.org/10.6084/m9.figshare.35335981.v1",
+    "https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026",
+    "https://openalex.org/W7250403014",
+    "https://openalex.org/W7252389438",
+    "https://www.wikidata.org/wiki/Q141493753"
+  ],
+  "creator": {
+    "@type": "Organization",
+    "name": "SIIL Ostomy",
+    "url": "https://www.siilostomy.com/"
+  },
+  "keywords": [
+    "ostomy",
+    "stoma",
+    "colostomy",
+    "ileostomy",
+    "urostomy",
+    "ostomy belt",
+    "ostomy bag covers",
+    "ostomy underwear",
+    "adaptive clothing",
+    "sizing",
+    "open data"
+  ],
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "color-share-2026",
+      "name": "color_share_2026.csv",
+      "description": "Colour share of colour-tracked ostomy garments, 2026",
+      "contentUrl": "data/color_share_2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "070dd9558226443acbbb306504dc8a725f975f4ecafd6bf71c8d855a84a0f88e",
+      "contentSize": "336 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "garment-category-share-2026",
+      "name": "garment_category_share_2026.csv",
+      "description": "Share of ostomy garment demand by category, 2026",
+      "contentUrl": "data/garment_category_share_2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "8f2177099f9feeb9df315d048a83cc460fa63246a5b8841dfdc6ebb61a3ef81f",
+      "contentSize": "516 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "seasonality-index-2026",
+      "name": "seasonality_index_2026.csv",
+      "description": "Seasonality indices published in the report (January 2026 = 1.0)",
+      "contentUrl": "data/seasonality_index_2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "ef48ddce1555a339d49b2118c3801844f3fbe7d134bdd73cdc3e84138af16020",
+      "contentSize": "401 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "size-distribution-2026",
+      "name": "size_distribution_2026.csv",
+      "description": "Size distribution of sized ostomy garments, 2026",
+      "contentUrl": "data/size_distribution_2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "e6ef10939abc55f0ce0d58ef7900cfe941a35b6a9da96131625ffe046f30538c",
+      "contentSize": "340 B"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "size-groups-2026",
+      "name": "size_groups_2026.csv",
+      "description": "Size groups, 2026",
+      "contentUrl": "data/size_groups_2026.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "7b871b374b1cbd599a319365ad2c2d39772c942552d58e665b67f1ef7fcc425b",
+      "contentSize": "207 B"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "color-share-2026-records",
+      "name": "color-share-2026",
+      "description": "Colour share of colour-tracked ostomy garments, 2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/color",
+          "name": "color",
+          "description": "Colour family (machine key)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "color"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/label",
+          "name": "label",
+          "description": "Human-readable label (English)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/share_pct",
+          "name": "share_pct",
+          "description": "Share of the base n, in percent (1 decimal)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "share_pct"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/n_units_base",
+          "name": "n_units_base",
+          "description": "Number of anonymised garment units the percentages are computed on",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "n_units_base"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/period_start",
+          "name": "period_start",
+          "description": "Start of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "period_start"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "color-share-2026/period_end",
+          "name": "period_end",
+          "description": "End of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "color-share-2026"
+            },
+            "extract": {
+              "column": "period_end"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "garment-category-share-2026-records",
+      "name": "garment-category-share-2026",
+      "description": "Share of ostomy garment demand by category, 2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/category",
+          "name": "category",
+          "description": "Garment family (machine key)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "category"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/label",
+          "name": "label",
+          "description": "Human-readable label (English)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/share_pct",
+          "name": "share_pct",
+          "description": "Share of the base n, in percent (1 decimal)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "share_pct"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/n_units_base",
+          "name": "n_units_base",
+          "description": "Number of anonymised garment units the percentages are computed on",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "n_units_base"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/period_start",
+          "name": "period_start",
+          "description": "Start of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "period_start"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "garment-category-share-2026/period_end",
+          "name": "period_end",
+          "description": "End of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "garment-category-share-2026"
+            },
+            "extract": {
+              "column": "period_end"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "seasonality-index-2026-records",
+      "name": "seasonality-index-2026",
+      "description": "Seasonality indices published in the report (January 2026 = 1.0)",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "seasonality-index-2026/series",
+          "name": "series",
+          "description": "Garment family the index refers to",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "seasonality-index-2026"
+            },
+            "extract": {
+              "column": "series"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "seasonality-index-2026/month",
+          "name": "month",
+          "description": "Calendar month (YYYY-MM)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "seasonality-index-2026"
+            },
+            "extract": {
+              "column": "month"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "seasonality-index-2026/index_vs_january",
+          "name": "index_vs_january",
+          "description": "Monthly volume index, January 2026 = 1.0",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "seasonality-index-2026"
+            },
+            "extract": {
+              "column": "index_vs_january"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "seasonality-index-2026/published_as",
+          "name": "published_as",
+          "description": "How the figure is worded in the public report",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "seasonality-index-2026"
+            },
+            "extract": {
+              "column": "published_as"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "seasonality-index-2026/n_units_base",
+          "name": "n_units_base",
+          "description": "Number of anonymised garment units the percentages are computed on",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "seasonality-index-2026"
+            },
+            "extract": {
+              "column": "n_units_base"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "size-distribution-2026-records",
+      "name": "size-distribution-2026",
+      "description": "Size distribution of sized ostomy garments, 2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/size",
+          "name": "size",
+          "description": "Garment size label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "size"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/label",
+          "name": "label",
+          "description": "Human-readable label (English)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/share_pct",
+          "name": "share_pct",
+          "description": "Share of the base n, in percent (1 decimal)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "share_pct"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/n_units_base",
+          "name": "n_units_base",
+          "description": "Number of anonymised garment units the percentages are computed on",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "n_units_base"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/period_start",
+          "name": "period_start",
+          "description": "Start of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "period_start"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-distribution-2026/period_end",
+          "name": "period_end",
+          "description": "End of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "size-distribution-2026"
+            },
+            "extract": {
+              "column": "period_end"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "size-groups-2026-records",
+      "name": "size-groups-2026",
+      "description": "Size groups, 2026",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/size_group",
+          "name": "size_group",
+          "description": "Size group",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "size_group"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/label",
+          "name": "label",
+          "description": "Human-readable label (English)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "label"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/share_pct",
+          "name": "share_pct",
+          "description": "Share of the base n, in percent (1 decimal)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "share_pct"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/n_units_base",
+          "name": "n_units_base",
+          "description": "Number of anonymised garment units the percentages are computed on",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "n_units_base"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/period_start",
+          "name": "period_start",
+          "description": "Start of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "period_start"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "size-groups-2026/period_end",
+          "name": "period_end",
+          "description": "End of the observation window",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "size-groups-2026"
+            },
+            "extract": {
+              "column": "period_end"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
