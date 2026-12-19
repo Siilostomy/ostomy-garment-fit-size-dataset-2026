@@ -6,7 +6,17 @@
   "description": "Aggregated, anonymised percentages and indices from SIIL Ostomy's 2026 Ostomy Clothing Fit & Size Report: garment category share (n = 46,580 garment units), size distribution (n = 42,646 sized units), colour share (n = 41,594 colour-tracked units) and two seasonality indices. Zero personal data, no order-level records, no revenue and no absolute monthly units.",
   "version": "1.1.0",
   "created": "2026-12-05",
+  "modified": "2026-12-19",
   "homepage": "https://www.siilostomy.com/datasets/ostomy-garment-fit-size-2026/",
+  "doi": "10.5281/zenodo.25082153",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.25082153",
+    "https://doi.org/10.6084/m9.figshare.35335981.v1",
+    "https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026",
+    "https://openalex.org/W7250403014",
+    "https://openalex.org/W7252389438",
+    "https://www.wikidata.org/wiki/Q141493753"
+  ],
   "keywords": [
     "ostomy",
     "stoma",
@@ -15,6 +25,7 @@
     "urostomy",
     "ostomy clothing",
     "ostomy belt",
+    "ostomy bag covers",
     "size distribution",
     "adaptive clothing",
     "open data"
@@ -122,8 +133,24 @@
       "path": "https://doi.org/10.5281/zenodo.25082153"
     },
     {
+      "title": "Figshare companion archive (DOI 10.6084/m9.figshare.35335981.v1)",
+      "path": "https://doi.org/10.6084/m9.figshare.35335981.v1"
+    },
+    {
       "title": "GitHub repository (Siilostomy/ostomy-garment-fit-size-dataset-2026)",
       "path": "https://github.com/Siilostomy/ostomy-garment-fit-size-dataset-2026"
+    },
+    {
+      "title": "OpenAlex record (Zenodo)",
+      "path": "https://openalex.org/W7250403014"
+    },
+    {
+      "title": "OpenAlex record (Figshare)",
+      "path": "https://openalex.org/W7252389438"
+    },
+    {
+      "title": "Wikidata entity (Q141493753)",
+      "path": "https://www.wikidata.org/wiki/Q141493753"
     }
   ],
   "temporal": {
@@ -346,6 +373,5 @@
         ]
       }
     }
-  ],
-  "doi": "10.5281/zenodo.25082153"
+  ]
 }
